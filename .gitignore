@@ -1,0 +1,59 @@
+# Backend env/secrets
+.env
+.env.*
+!.env.example
+backend2/.env
+backend2/.env.*
+!backend2/.env.example
+
+# Python
+venv/
+env/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Backend generated/local files
+*.db
+*.sqlite
+*.sqlite3
+uploads/
+backend2/uploads/
+logs/
+*.log
+
+# Hugging Face / model files
+.cache/
+models/
+huggingface/
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# Frontend
+node_modules/
+frontend/node_modules/
+dist/
+build/
+frontend/dist/
+frontend/build/
+
+# Frontend env
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Docker local override
+docker-compose.override.yml
